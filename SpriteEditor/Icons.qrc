@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/Icons">
+        <file>svg/iconmonstr-pencil-filled.svg</file>
+        <file>svg/iconmonstr-eraser-2.svg</file>
+        <file>svg/iconmonstr-paint-bucket-10.svg</file>
+        <file>svg/iconmonstr-selection-17.svg</file>
+        <file>svg/iconmonstr-circle-2.svg</file>
+        <file>svg/iconmonstr-line-one-vertical-lined.svg</file>
+        <file>svg/iconmonstr-square-4.svg</file>
+        <file>svg/iconmonstr-media-control-48.svg</file>
+        <file>svg/iconmonstr-media-control-49.svg</file>
+        <file>svg/iconmonstr-caret-left-circle-filled.svg</file>
+        <file>svg/iconmonstr-eye-check-filled.svg</file>
+        <file>svg/iconmonstr-caret-right-circle-filled.svg</file>
+        <file>svg/iconmonstr-eye-x-filled.svg</file>
+        <file>svg/iconmonstr-plus-square-filled.svg</file>
+        <file>svg/iconmonstr-minus-square-filled.svg</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file>images/iconmonstr-heart-x-lined-240.png</file>
+    </qresource>
+</RCC>
